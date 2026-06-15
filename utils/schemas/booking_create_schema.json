@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Booking Create Request",
+  "type": "object",
+  "required": ["firstname", "lastname", "totalprice", "depositpaid", "bookingdates"],
+  "properties": {
+    "firstname": { "type": "string", "minLength": 2 },
+    "lastname": { "type": "string", "minLength": 2 },
+    "totalprice": { "type": "integer", "minimum": 1 },
+    "depositpaid": { "type": "boolean" },
+    "bookingdates": {
+      "type": "object",
+      "required": ["checkin", "checkout"],
+      "properties": {
+        "checkin": { "type": "string" },
+        "checkout": { "type": "string" }
+      }
+    },
+    "additionalneeds": { "type": ["string", "null"] }
+  }
+}

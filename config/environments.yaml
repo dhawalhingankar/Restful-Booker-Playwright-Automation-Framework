@@ -1,0 +1,27 @@
+qa:
+  base_url: "https://restful-booker.herokuapp.com"
+  timeout: 30000
+  default_headers:
+    Content-Type: "application/json"
+    Accept: "application/json"
+
+dev:
+  base_url: "https://restful-booker.herokuapp.com"
+  timeout: 30000
+  default_headers:
+    Content-Type: "application/json"
+    Accept: "application/json"
+
+stage:
+  base_url: "https://restful-booker.herokuapp.com"
+  timeout: 30000
+  default_headers:
+    Content-Type: "application/json"
+    Accept: "application/json"
+
+prod:
+  base_url: "https://restful-booker.herokuapp.com"
+  timeout: 30000
+  default_headers:
+    Content-Type: "application/json"
+    Accept: "application/json"
