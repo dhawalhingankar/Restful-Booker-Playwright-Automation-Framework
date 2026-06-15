@@ -35,3 +35,25 @@ A scalable, maintainable, and production-ready **API Test Automation Framework**
 ---
 
 ## 📁 Project Structure
+
+api-automation-framework/
+├── config/
+│   ├── config.py
+│   └── environments.yaml
+├── api_clients/
+│   ├── base_client.py          # Core HTTP logic + auth handling
+│   ├── auth_client.py          # Authentication operations
+│   └── booking_client.py       # Booking CRUD operations
+├── models/
+│   └── booking.py              # Pydantic models for Booking
+├── tests/
+│   ├── conftest.py             # Shared fixtures
+│   ├── test_auth.py
+│   └── test_booking.py
+├── utils/
+│   └── validators.py
+├── reports/                    # Generated HTML reports
+├── logs/                       # Log files
+├── requirements.txt
+├── pytest.ini
+└── README.md
